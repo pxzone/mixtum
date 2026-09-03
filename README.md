@@ -19,7 +19,7 @@ Premium Bitcoin Mixer. Unsurpassable level of anonymity
 - Telegram Bot: https://t.me/mixtum_bot
 - Reddit: https://reddit.com/user/mixtum_bitcoin_mixer
 - Email: support@mixtum.io
-- Cearnet: https://mixtum.io
+- Clearnet: https://mixtum.io
 - TOR: mixtumjzn2tsiusfkdhutntamspsg43kgt764qbdaxjebce4h6fcfiad.onion
 
  
